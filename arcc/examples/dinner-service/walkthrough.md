@@ -29,14 +29,12 @@ Responsibility also gets lost at handoffs. A note that is saved is not a note th
 
 ## Gaps found
 
-- **Walk-ins** have no reservation, so an allergy never passes the Reservation agent. The waiter needs a way to record it at the table.
-- **Delivery differs from the order.** Goods receiving is a human step that no agent card covers.
-- **Mixed stock:** old and new product, or an already prepared batch, can exist side by side. Dish-level data is not enough.
+The list is short on purpose. It shows what the cards reveal, not everything a real restaurant would need.
+
+- **A human step no card covers:** goods receiving. If the delivery differs from the order, no agent sees it.
 - **Changes after ordering:** open orders must be rechecked when a dish becomes "unchecked".
-- **Retraction:** changed or cancelled bookings must update what staff see.
 - **Untrusted input:** guest notes and supplier texts are data. They must not be able to remove an allergy or clear a dish.
-- **Misses:** recognition can miss an allergy (for example a dish name instead of an allergen). "None found" is not proof, which is why seating and ordering checks remain.
-- **Privacy:** an allergy is health data. Purpose, access, retention and consent for follow-ups are open.
+- **Misses:** recognition can miss an allergy (for example a dish name instead of an allergen). "None found" is not proof, which is why the checks at seating and ordering remain.
 
 ## Open design questions
 
