@@ -24,6 +24,7 @@ Responsibility also gets lost at handoffs. A note that is saved is not a note th
 ## Decisions for this example
 
 - **Who recognises the allergy in free text:** the Reservation agent, at intake, using the allergen and term list that the Menu agent maintains. Recognising what the guest has, knowing what dishes contain and checking an order against both are three different tasks, and they stay with different roles. Unclear notes go to a person. The alternative, giving recognition to the Menu agent because it knows the dishes, was considered and not chosen.
+- **How recognition runs:** as one model step inside the Reservation agent, not as a separate subagent. The output is fixed ("allergy", "unclear", "none found") and the step has no tools. A separate agent would need its own card, owner and handoff for a single classification.
 - **Owners (assumed roles):** the restaurant manager for Reservation, the head chef for Menu and Purchasing.
 
 ## Gaps found
@@ -39,6 +40,5 @@ Responsibility also gets lost at handoffs. A note that is saved is not a note th
 
 ## Open design questions
 
-- **Does recognition need a separate subagent,** or is one model call with a fixed output and no tools enough? Either way the original note stays visible.
 - **Does each part need an agent at all?** The check of a dish against an allergy should be a fixed rule, not a model decision.
 - **Who checks the ingredients** after a change, and how?
