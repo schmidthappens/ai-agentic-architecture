@@ -2,7 +2,7 @@
 
 One small card per agent. It says what the agent is responsible for, how much it may decide on its own, and who it works with. It describes the agent's contract and limits, not its model, framework or prompt.
 
-**Status:** draft v0.2. A worked example ("Dinner Service") is in progress. Not yet tested with other people.
+**Status:** draft v0.2. One worked example (Dinner Service) exists. Not yet tested with other people.
 
 ## Where the idea comes from
 
@@ -26,6 +26,7 @@ Agents need more than that. A conventional class does only what its code says. A
 
 - [card-template.md](card-template.md): front and back.
 - [fill-in-guide.md](fill-in-guide.md): what to fill in and what to leave out.
+- [examples/dinner-service](examples/dinner-service/README.md): three cooperating agents and one allergy note.
 
 ## Limits
 
