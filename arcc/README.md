@@ -6,7 +6,9 @@ One small card per agent. It says what the agent is responsible for, how much it
 
 ## Where the idea comes from
 
-The card is inspired by CRC cards (Class-Responsibility-Collaboration), introduced by Kent Beck and Ward Cunningham as a way to design object-oriented systems by playing through scenarios with index cards. A CRC card names a class, its responsibilities and its collaborators.
+The card is inspired by CRC cards (Class-Responsibility-Collaboration), introduced by Kent Beck and Ward Cunningham at OOPSLA 1989 as a teaching tool, used by playing through scenarios with index cards. A CRC card names a class, its responsibilities and its collaborators.
+
+The idea came while reading Ali Arsanjani and Juan Pablo Bustos, *Agentic Architectural Patterns for Building Multi-Agent Systems* (Packt, 2026). The card itself is the author's own idea. The book's authors have not reviewed or endorsed it.
 
 Agents need more than that. A conventional class does only what its code says. An agent that uses a model chooses its own steps within the access it has, so not listing something as a responsibility does not stop it from happening. The card therefore adds:
 
@@ -24,6 +26,8 @@ Agents need more than that. A conventional class does only what its code says. A
 
 ## Files
 
+- [definition.md](definition.md): terms, the four levels, what the card is not.
+- [usage.md](usage.md): filling in one card, and a short paper walkthrough.
 - [card-template.md](card-template.md): front and back.
 - [fill-in-guide.md](fill-in-guide.md): what to fill in and what to leave out.
 - [examples/dinner-service](examples/dinner-service/README.md): three cooperating agents and one allergy note.
