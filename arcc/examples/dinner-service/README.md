@@ -4,7 +4,7 @@ Three cooperating agents in a restaurant: Reservation, Menu and Purchasing. The 
 
 This example illustrates design thinking with the card. It is not food safety guidance.
 
-**Status:** draft. The walkthrough was done on paper by the author, not yet played through with other people.
+**Status:** draft. The walkthrough was done on paper by the author, not yet played through with other people. The owners on the cards are assumed roles for the example.
 
 | File | Content |
 |---|---|

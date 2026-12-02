@@ -4,15 +4,15 @@
 
 ```text
 +----------------------------------------------------------------+
-| PURCHASING AGENT                                 Owner: open   |
+| PURCHASING AGENT                              Owner: head chef |
 | Purpose: keeps ingredients available                           |
 +----------------------------------------------------------------+
-| RESPONSIBLE FOR                                    AUTONOMY    |
-| - monitors stock                                   AUTO        |
-| - orders ingredients on the kitchen's approved     NOTIFY      |
-|   list                                                         |
-| - orders a substitute                              APPROVE     |
-| - reports changed products to the Menu agent       AUTO        |
+| RESPONSIBLE FOR                                   AUTONOMY     |
+| - monitors stock                                  AUTO         |
+| - orders ingredients on the kitchen's             NOTIFY       |
+|   approved list                                                |
+| - orders a substitute                             APPROVE      |
+| - reports changed products to the Menu agent      AUTO         |
 +-------------------------------+--------------------------------+
 | USES                          | WORKS WITH                     |
 | inventory (read)              | [AGENT] Menu: product changes  |

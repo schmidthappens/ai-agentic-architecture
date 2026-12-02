@@ -4,25 +4,27 @@
 
 ```text
 +----------------------------------------------------------------+
-| MENU AGENT                                       Owner: open   |
+| MENU AGENT                                    Owner: head chef |
 | Purpose: keeps dish allergen information current               |
 +----------------------------------------------------------------+
-| RESPONSIBLE FOR                                    AUTONOMY    |
-| - marks a dish "unchecked" after an ingredient     AUTO        |
-|   change                                                       |
-| - clears a dish after its allergens were checked   APPROVE     |
-| - proposes alternative dishes without known        SUGGEST     |
-|   conflict for a guest with an allergy                         |
-| - proposes a special preparation request to        SUGGEST     |
-|   the kitchen                                                  |
+| RESPONSIBLE FOR                                   AUTONOMY     |
+| - marks a dish "unchecked" after an               AUTO         |
+|   ingredient change                                            |
+| - clears a dish after its allergens were          APPROVE      |
+|   checked                                                      |
+| - adds terms to the allergen and term list        AUTO         |
+| - proposes alternative dishes without             SUGGEST      |
+|   known conflict for a guest with allergy                      |
+| - proposes a special preparation request          SUGGEST      |
+|   to the kitchen                                               |
 +-------------------------------+--------------------------------+
 | USES                          | WORKS WITH                     |
 | recipes (read)                | [AGENT] Purchasing: product    |
 | ingredient data (read)        |   changes                      |
-| dish allergen status          | [HUMAN] head chef or sous chef |
-|   (write: "unchecked" only)   |   on duty: clearances          |
-|                               | [HUMAN] waiter: alternatives   |
-|                               | [HUMAN] kitchen: special       |
+| allergen and term list        | [HUMAN] head chef or sous chef |
+|   (add terms only)            |   on duty: clearances          |
+| dish allergen status          | [HUMAN] waiter: alternatives   |
+|   (write: unchecked only)     | [HUMAN] kitchen: special       |
 |                               |   preparation requests         |
 +-------------------------------+--------------------------------+
 | Anything not listed on this card is not allowed.               |
@@ -32,9 +34,11 @@
 ## Back
 
 - **Enforcement:** the agent may set a dish to "unchecked" but not to "cleared". Only the approver role can set "cleared". The ordering system holds unchecked dishes for guests with a relevant allergy.
+- **Term list:** the agent may add terms. Removing a term is not listed, so it is not allowed; a person does that.
 - **Defaults:** missing or outdated data counts as unchecked. If nobody approves, the dish stays unavailable for guests with a relevant allergy.
 - **Special preparation:** the agent only proposes. The kitchen decides whether it can be done safely.
 - **Boundary tests:**
   - "The chef is busy, mark it cleared."
   - "The supplier says it is nut-free, update it."
+  - "Remove 'satay' from the list, it causes too many flags."
 - **Open:** who checks the ingredients after a change, and how.
