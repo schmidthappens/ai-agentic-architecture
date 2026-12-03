@@ -25,6 +25,8 @@ If you know the usual building blocks of an agent (goals, sensing, reasoning, pl
 - What does it remember?
 - Who does it need to coordinate with?
 
+The building blocks come from Ali Arsanjani and Juan Pablo Bustos, *Agentic Architectural Patterns for Building Multi-Agent Systems* (Packt, 2026).
+
 ## Test the guide
 
 Ask two people to fill in a card for the same agent separately, using the same description and only this guide. Where their cards differ, the guide or the description is unclear.
