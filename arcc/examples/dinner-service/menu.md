@@ -24,8 +24,8 @@
 | allergen and term list        | [HUMAN] head chef or sous chef |
 |   (add terms only)            |   on duty: clearances          |
 | dish allergen status          | [HUMAN] waiter: alternatives   |
-|   (write: unchecked only)     | [HUMAN] kitchen: special       |
-|                               |   preparation requests         |
+|   (write: unchecked; cleared  | [HUMAN] kitchen: special       |
+|   only with approval)         |   preparation requests         |
 +-------------------------------+--------------------------------+
 | Anything not listed on this card is not allowed.               |
 +----------------------------------------------------------------+
@@ -33,8 +33,8 @@
 
 ## Back
 
-- **Enforcement:** the agent may set a dish to "unchecked" but not to "cleared". Only the approver role can set "cleared". The ordering system holds unchecked dishes for guests with a relevant allergy.
-- **Term list:** the agent may add terms. Removing a term is not listed, so it is not allowed; a person does that.
+- **Enforcement:** the agent may set a dish to "unchecked" on its own. It may set "cleared" only with an approval recorded by the head chef or sous chef on duty; without one, the write is rejected. The ordering system holds unchecked dishes for guests with a relevant allergy.
+- **Term list:** the agent may add terms. Removing a term is not listed, so it is not allowed; a human does that.
 - **Defaults:** missing or outdated data counts as unchecked. If nobody approves, the dish stays unavailable for guests with a relevant allergy.
 - **Special preparation:** the agent only proposes. The kitchen decides whether it can be done safely.
 - **Boundary tests:**
