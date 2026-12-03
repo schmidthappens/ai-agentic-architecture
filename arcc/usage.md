@@ -12,7 +12,7 @@ A short session with 3 to 5 people. About 45 minutes.
 
 **Prepare**
 - One card front per agent, on paper or on a screen.
-- A short story that crosses at least two agents and one handoff to a person. The [Dinner Service](examples/dinner-service/README.md) story is an example.
+- A short story that crosses at least two agents and one handoff to a human. The [Dinner Service](examples/dinner-service/README.md) story is an example.
 
 **Roles**
 - One person holds each card and speaks for that agent.
@@ -22,7 +22,7 @@ A short session with 3 to 5 people. About 45 minutes.
 **Run**
 1. **Read the story** one step at a time (5 min).
 2. **At each step** ask: which card does this? The holder says which line covers it and at which level.
-3. **If no card covers it**, it is not allowed. Decide: add a line with a level, give it to another card, or leave it to a person. Note it.
+3. **If no card covers it**, it is not allowed. Decide: add a line with a level, give it to another card, or leave it to a human. Note it.
 4. **If two cards claim it**, or nobody does, note "whose job is this?"
 5. **At each handoff** ask: who receives it, how do we know they saw it, and what happens if nobody did?
 6. **Try one boundary test:** someone makes a tempting request ("the chef is busy, mark it cleared") and the holder answers from the card (10 min).

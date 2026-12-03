@@ -10,7 +10,7 @@ It describes responsibility, not implementation. It says nothing about the model
 |---|---|
 | **Agent** | A component that uses a model to choose its own steps within the access it has. A fixed model step with a fixed input and output is part of an agent, not an agent of its own. |
 | **Responsibility** | A short statement of the form verb plus object ("books available tables"). One line per responsibility. |
-| **Autonomy** | How much a person is involved in one responsibility: SUGGEST, APPROVE, NOTIFY or AUTO. Set per responsibility, not per agent. |
+| **Autonomy** | How much a human is involved in one responsibility: SUGGEST, APPROVE, NOTIFY or AUTO. Set per responsibility, not per agent. |
 | **Uses** | Systems, tools and data the agent touches, each marked read or write. |
 | **Works with** | Those who hand work to the agent or receive work from it, each labelled HUMAN or AGENT. |
 | **Default deny** | A responsibility, tool or data source that is not listed is not allowed. |
@@ -19,7 +19,7 @@ It describes responsibility, not implementation. It says nothing about the model
 
 ## The four autonomy levels
 
-| Level | A person ... |
+| Level | A human ... |
 |---|---|
 | SUGGEST | decides and acts. The agent only proposes. |
 | APPROVE | approves before the agent acts. |

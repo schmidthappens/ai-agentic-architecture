@@ -22,9 +22,9 @@
 
 | Level | Meaning |
 |---|---|
-| SUGGEST | The agent proposes; a person decides and carries it out. |
-| APPROVE | The agent acts only after a person approves. |
-| NOTIFY | The agent acts, then informs a person who can intervene or correct. |
+| SUGGEST | The agent proposes; a human decides and carries it out. |
+| APPROVE | The agent acts only after a human approves. |
+| NOTIFY | The agent acts, then informs a human who can intervene or correct. |
 | AUTO | The agent acts without routine human involvement; actions are logged. |
 
 Autonomy is set per responsibility, not per agent.

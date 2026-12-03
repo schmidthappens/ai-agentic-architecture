@@ -5,8 +5,8 @@
 | Name, owner, purpose | role name; accountable person or role; one sentence on the outcome | model, framework, prompt | Can an outsider say why this agent exists and who answers for it? |
 | Responsible for | duties as verb plus object, for example "cancels a guest's own reservation"; limits inside the wording, for example "up to 8 guests" | vague verbs such as "handles", "manages", "supports"; tool names; other roles' duties | What is left undone if this agent does not do it? |
 | Autonomy | one level per line | one level for the whole agent | Who can still intervene, and how? |
-| Uses | systems, tools and data, marked read or write | people or agents who take on or receive work | Does it only supply data or carry out a fixed operation? |
-| Works with | people and agents who give or receive work, labelled HUMAN or AGENT, with what is exchanged | databases and APIs | Who has to act next? |
+| Uses | systems, tools and data, marked read or write | humans or agents who take on or receive work | Does it only supply data or carry out a fixed operation? |
+| Works with | humans and agents who give or receive work, labelled HUMAN or AGENT, with what is exchanged | databases and APIs | Who has to act next? |
 
 ## Rules
 

@@ -10,7 +10,7 @@ A guest books online and writes in the notes field: "Window seat if possible. My
 
 1. **Reservation** books the table, records the note and flags it as "allergy", "unclear" or "none found", using the term list maintained by Menu. The original note stays visible. It confirms the table, not safety.
 2. **Purchasing** proposes the substitute. The head chef approves or rejects it. Without an answer, no substitute is ordered.
-3. If approved, **Menu** marks the affected dishes "unchecked" until their ingredients are checked and a named approver clears them.
+3. If approved, **Menu** marks the affected dishes "unchecked" until their ingredients are checked and a named approver approves the clearance.
 4. **Seating:** the waiter confirms with the guest who has which allergy.
 5. **Order:** the ordering system compares dishes with the allergy. It blocks conflicting dishes and holds unchecked ones.
 6. The waiter offers alternatives. For special preparation, the kitchen decides.
@@ -23,7 +23,7 @@ Responsibility also gets lost at handoffs. A note that is saved is not a note th
 
 ## Decisions for this example
 
-- **Who recognises the allergy in free text:** the Reservation agent, at intake, using the allergen and term list that the Menu agent maintains. Recognising what the guest has, knowing what dishes contain and checking an order against both are three different tasks, and they stay with different roles. Unclear notes go to a person. The alternative, giving recognition to the Menu agent because it knows the dishes, was considered and not chosen.
+- **Who recognises the allergy in free text:** the Reservation agent, at intake, using the allergen and term list that the Menu agent maintains. Recognising what the guest has, knowing what dishes contain and checking an order against both are three different tasks, and they stay with different roles. Unclear notes go to a human. The alternative, giving recognition to the Menu agent because it knows the dishes, was considered and not chosen.
 - **How recognition runs:** as one model step inside the Reservation agent, not as a separate subagent. The output is fixed ("allergy", "unclear", "none found") and the step has no tools. A separate agent would need its own card, owner and handoff for a single classification.
 - **Owners (assumed roles):** the restaurant manager for Reservation, the head chef for Menu and Purchasing.
 
